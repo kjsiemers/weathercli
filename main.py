@@ -19,7 +19,9 @@ def main():
     temp_dict = line['main']
     print(f"Temp_dict is: {temp_dict}\n")
     # need code to round floats here:
-    print(f"Current temperature is {temp_dict['temp']-273.15} C / {(temp_dict['temp']-273.15)*(9/5)+32} F.\n")
+    temp_rounded = round(temp_dict['temp']-273.15, 1)
+    temp_fahrenheit = round((temp_dict['temp']-273.15)*(9/5)+32, 1)
+    print(f"Current temperature is {temp_rounded} C / {temp_fahrenheit} F.\n")
 
 if __name__ == "__main__":
     main()
