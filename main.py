@@ -2,7 +2,7 @@ def main():
     import requests
     import json
     # create inputs here
-    appid = "820402e6505f371620e8893026b38bae"
+    appid = "SUPPLY_YOUR_OWN"
     #url_city = "https://api.openweathermap.org/geo"
     # Jackson, MI for testing:
     lat = "42.2465036"
